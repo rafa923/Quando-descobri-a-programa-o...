@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rafael Guedes — Programação que transforma</title>
+  <style>
+    :root{
+      --bg1:#0f172a; --accent1:#00f5d4; --accent2:#7c3aed;
+      --card1:linear-gradient(180deg,#3a86ff,#001d3d);
+      --card2:linear-gradient(180deg,#ff006e,#3a0ca3);
+      --card3:linear-gradient(180deg,#80ed99,#135f35);
+      --text:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial,Helvetica;background:linear-gradient(160deg,#0b1020,#001428);color:var(--text);min-height:100vh}
+    .wrap{max-width:1100px;margin:32px auto;padding:24px}
+    header{padding:36px;border-radius:12px;background:linear-gradient(180deg,#1400FF,#6A00F4);text-align:center}
+    header h1{margin:0;font-size:34px}
+    header p{margin:10px 0 0;color:rgba(255,255,255,0.9)}
+    .hero{display:flex;gap:24px;align-items:center;margin-top:26px}
+    .hero .left{flex:1}
+    .hero .right{width:360px}
+    .btn-primary{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--accent1);color:#001;font-weight:700;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+    .card{padding:22px;border-radius:16px;color:#fff;min-height:200px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:rgba(255,255,255,0.93)}
+    .card .explore{margin-top:12px;font-weight:700;text-decoration:underline}
+    .card.bright{background:var(--card1)}
+    .card.neon{background:var(--card2)}
+    .card.green{background:var(--card3)}
+    nav{display:flex;gap:12px;justify-content:center;margin-top:18px}
+    nav a{color:var(--accent1);text-decoration:none;font-weight:700}
+    footer{text-align:center;padding:28px;margin-top:36px;color:rgba(255,255,255,0.7)}
+    @media(max-width:820px){.hero{flex-direction:column}.hero .right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Rafael Guedes</h1>
+      <p>Programação que transforma: do primeiro vídeo no YouTube ao sonho de viajar pelo mundo.</p>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <h2>✨ Como a programação abriu meu mundo</h2>
+        <p>Entrei na faculdade sem saber a carreira. Vi vídeos na internet sobre programação e oportunidades, me interessei e mergulhei. Agora, no penúltimo semestre, rastreio projetos, aprendo todo dia e vejo as portas se abrindo: trabalho remoto, vagas internacionais e liberdade financeira.</p>
+        <p style="margin-top:14px"><a class="btn-primary" href="viagens.html">Ver histórias reais →</a></p>
+      </div>
+      <div class="right">
+        <div style="padding:18px;border-radius:14px;background:linear-gradient(180deg,#061229, #0b1630);">
+          <h3 style="margin:0">Destaques</h3>
+          <ul style="margin-top:12px;color:rgba(255,255,255,0.9);padding-left:18px">
+            <li>Projetos práticos publicados no GitHub</li>
+            <li>Estágio e oportunidades remotas</li>
+            <li>Visão para carreira internacional</li>
+          </ul>
+          <p style="margin-top:12px"><a href="carreira.html" class="btn-primary" style="background:var(--accent2);color:#fff">Como começar →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <a class="card bright" href="viagens.html">
+        <div>
+          <div class="icon">✈️</div>
+          <h3>Trabalhe e viaje o mundo</h3>
+          <p>Mostro caminhos reais para trabalhar remoto e viajar: clientes internacionais, freelancing e vagas remotas que pagam em dólar.</p>
+        </div>
+        <div class="explore">Explorar →</div>
+      </a>
+
+      <a class="card neon" href="carreira.html">
+        <div>
+          <div class="icon">💼</div>
+          <h3>Carreira Internacional</h3>
+          <p>Como preparar currículo, GitHub, e entrevistas para conseguir vagas em empresas estrangeiras.</p>
+        </div>
+        <div class="explore">Explorar →</div>
+      </a>
+
+      <a class="card green" href="liberdade.html">
+        <div>
+          <div class="icon">💸</div>
+          <h3>Liberdade Financeira</h3>
+          <p>Estratégias para transformar habilidades em renda: estágios, freelas e produtos digitais.</p>
+        </div>
+        <div class="explore">Explorar →</div>
+      </a>
+    </section>
+
+    <nav>
+      <a href="index.html">Home</a> •
+      <a href="viagens.html">Viagens</a> •
+      <a href="carreira.html">Carreira</a> •
+      <a href="liberdade.html">Liberdade</a>
+    </nav>
+
+    <footer>
+      © 2025 Rafael Guedes — Programação que transforma vidas.
+    </footer>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viagens — Trabalhe e Viaje | Rafael Guedes</title>
+  <style>
+    body{margin:0;font-family:Inter,Arial;background:linear-gradient(180deg,#021124,#021a2b);color:#fff}
+    .wrap{max-width:980px;margin:32px auto;padding:24px}
+    header{padding:28px;border-radius:12px;background:linear-gradient(90deg,#00f5d4,#7c3aed);text-align:center}
+    header h1{margin:0}
+    .content{margin-top:18px;background:linear-gradient(180deg,#071a2b,#061224);padding:20px;border-radius:12px}
+    .kpis{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+    .kpi{flex:1;min-width:160px;background:#071428;padding:14px;border-radius:10px;text-align:center}
+    a.cta{display:inline-block;margin-top:16px;padding:10px 16px;background:#00f5d4;color:#001;border-radius:10px;text-decoration:none;font-weight:700}
+    nav{margin-top:18px}
+    nav a{color:#00f5d4;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><h1>Trabalhe e Viaje o Mundo</h1><p>Como a programação pode te permitir trabalhar de qualquer lugar e pagar viagens incríveis.</p></header>
+
+    <div class="content">
+      <h2>Histórias reais</h2>
+      <p>Com habilidades em desenvolvimento você pode: conseguir contratos com clientes internacionais, participar de equipes remotas e aceitar trabalhos por hora em moedas fortes. Isso permite planejar viagens e até morar temporariamente em outros países.</p>
+
+      <div class="kpis">
+        <div class="kpi"><strong>Remoto</strong><div>Trabalhe de onde quiser</div></div>
+        <div class="kpi"><strong>Pagamentos em dólar</strong><div>Clientes estrangeiros pagam melhor</div></div>
+        <div class="kpi"><strong>Portfólio</strong><div>Leve seu GitHub para as entrevistas</div></div>
+      </div>
+
+      <p style="margin-top:16px">Dica prática: foque em APIs, Git, inglês técnico e portfólio com projetos que mostram resultados reais. <a class="cta" href="index.html">Voltar ao início</a></p>
+    </div>
+    <nav><a href="index.html">← Voltar</a></nav>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carreira Internacional | Rafael Guedes</title>
+  <style>
+    body{margin:0;font-family:Inter,Arial;background:linear-gradient(180deg,#0b0f1a,#081426);color:#fff}
+    .wrap{max-width:900px;margin:32px auto;padding:24px}
+    header{padding:24px;border-radius:12px;background:linear-gradient(90deg,#ff006e,#3a0ca3);text-align:center}
+    .steps{margin-top:18px;display:grid;grid-template-columns:1fr;gap:14px}
+    .step{background:#021224;padding:18px;border-radius:12px}
+    .step h3{margin:0 0 8px}
+    a.cta{display:inline-block;margin-top:12px;padding:10px 14px;background:#7c3aed;color:#fff;border-radius:10px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><h1>Carreira Internacional</h1><p>Passos práticos para se conectar com vagas no exterior.</p></header>
+
+    <div class="steps">
+      <div class="step">
+        <h3>1. GitHub bem organizado</h3>
+        <p>Projete repositórios pequenos e claros que mostrem entrega — README, deploy e exemplos.</p>
+      </div>
+
+      <div class="step">
+        <h3>2. Inglês técnico</h3>
+        <p>Comunique seu código, escreva documentação e participe de comunidades.</p>
+      </div>
+
+      <div class="step">
+        <h3>3. Networking e plataformas</h3>
+        <p>Use LinkedIn, Upwork, GitHub e comunidades open-source para achar oportunidades.</p>
+      </div>
+    </div>
+
+    <p style="margin-top:18px"><a class="cta" href="index.html">Voltar ao início</a></p>
+    <nav style="margin-top:14px"><a href="index.html">← Voltar</a></nav>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Liberdade Financeira | Rafael Guedes</title>
+  <style>
+    body{margin:0;font-family:Inter,Arial;background:linear-gradient(180deg,#021124,#052238);color:#fff}
+    .wrap{max-width:900px;margin:32px auto;padding:24px}
+    header{padding:24px;border-radius:12px;background:linear-gradient(90deg,#80ed99,#135f35);text-align:center}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+    .card{background:#041427;padding:16px;border-radius:12px}
+    a.cta{display:inline-block;margin-top:12px;padding:10px 14px;background:#80ed99;color:#002;border-radius:10px;text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><h1>Liberdade Financeira</h1><p>Como transformar conhecimento em renda — estágios, freelas e produtos digitais.</p></header>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Estágios</h3>
+        <p>Ganhe experiência e estabilidade financeira inicial.</p>
+      </div>
+      <div class="card">
+        <h3>Freelance</h3>
+        <p>Projetos pontuais com pagamento por entrega — monte um portfólio e suba preços gradualmente.</p>
+      </div>
+      <div class="card">
+        <h3>Produtos digitais</h3>
+        <p>Pequenos cursos, templates e ferramentas que vendem continuamente.</p>
+      </div>
+    </div>
+
+    <p style="margin-top:18px"><a class="cta" href="index.html">Voltar ao início</a></p>
+    <nav style="margin-top:14px"><a href="index.html">← Voltar</a></nav>
+  </div>
+</body>
+</html>
